@@ -1,8 +1,6 @@
 # DAKIRWA
 
-> **Lusdrey de Ruzhex Games presenta DAKIRWA | CITIES.**
->
-> Ruzhex Games is an independent video-game development agency identity in development. As of 2026-12-22, it is not legally registered as a video-game agency. This presentation does not assert that Ruzhex Games is a separately incorporated or registered legal entity, and it does not alter the creator's authorship or rights.
+> **DAKIRWA | CITIES — Un videojuego creado y desarrollado por Lusdrey.**
 
 DAKIRWA is an independent game-development brand created by **Lusdrey**. Its first mainline project is **DAKIRWA CITIES**, a city-building game in early development.
 
