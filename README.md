@@ -1,5 +1,7 @@
 # DAKIRWA
 
+> **DAKIRWA | CITIES — Un videojuego creado y desarrollado por Lusdrey.**
+
 DAKIRWA is an independent game-development brand created by **Lusdrey**. Its first mainline project is **DAKIRWA CITIES**, a city-building game in early development.
 
 ## Canon and creator rights
