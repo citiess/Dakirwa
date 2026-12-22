@@ -1,6 +1,6 @@
 # DAKIRWA
 
-DAKIRWA is an independent game-development brand. Its first mainline project is **DAKIRWA CITIES**, a city-building game in early development.
+DAKIRWA is an independent game-development brand created by **Lusdrey**. Its first mainline project is **DAKIRWA CITIES**, a city-building game in early development.
 
 ## About this repository
 
@@ -18,6 +18,12 @@ A public commit or document should not be interpreted as approval of unpublished
 
 DAKIRWA CITIES is in an early development and research phase. Its design, systems, technology, and release plans may evolve. Public information will distinguish confirmed project decisions from proposals and work in progress.
 
+## Creator and authorship
+
+The creator's public creative name is **Lusdrey**. The creator's civil identity is intentionally not published in this repository. Original materials are attributed to Lusdrey only where their origin and relevant rights have been verified.
+
+Third-party authors, collaborators, tools, technologies, and external materials will receive appropriate attribution where required or warranted. Attribution does not replace permission or a license.
+
 ## Publication principles
 
 - Publish only material reviewed for public disclosure.
@@ -28,14 +34,16 @@ DAKIRWA CITIES is in an early development and research phase. Its design, system
 
 ## Intellectual property and reuse
 
-No open-source or content license is currently granted by this repository. Unless a specific item states otherwise, public visibility does not grant permission to copy, modify, redistribute, or commercially use DAKIRWA materials.
+The repository's [provisional DAKIRWA Proprietary Rights Notice](LICENSE) (DPL-0.1) reserves rights in original materials whose relevant rights are controlled by Lusdrey. No open-source license or general reuse permission is granted. Public visibility does not by itself authorize copying, modification, redistribution, publication, or commercial use, except where applicable law permits or requires otherwise.
 
-Third-party names, marks, references, and materials remain the property of their respective owners. Their mention does not imply endorsement, partnership, or affiliation.
+Third-party names, marks, references, software, assets, and materials remain subject to their respective owners' rights and terms. The DAKIRWA notice does not override those terms or claim ownership of third-party material.
+
+See [COPYRIGHT.md](COPYRIGHT.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and [docs/BRAND_AND_NAME_STATUS.md](docs/BRAND_AND_NAME_STATUS.md) for the project's authorship, attribution, and brand-status policies.
 
 ## Contributions and contact
 
-Contribution guidelines and public support channels have not yet been established. Please do not assume that this repository is currently accepting code, assets, or other contributions.
+DAKIRWA is not currently accepting public contributions. See [CONTRIBUTING.md](CONTRIBUTING.md). No public support or rights-permission channel has yet been established.
 
 ---
 
-*This README describes the scope of the public repository; it does not replace project-specific documentation or grant rights beyond those expressly stated.*
+*The rights notice and policies are provisional project documentation, not a legal opinion or a substitute for qualified legal review.*
