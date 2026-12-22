@@ -1,5 +1,7 @@
 # DAKIRWA — Item-Level Rights Register Template
 
+This template implements the rights-verification requirements in [the DAKIRWA Foundational Canon](../CANON.md).
+
 Use one record per asset, document, code module, design, audio track, or other material whose origin or rights status matters. Keep completed internal records in the private development workspace; publish only entries cleared for public disclosure.
 
 ## Record
