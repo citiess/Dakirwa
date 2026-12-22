@@ -2,6 +2,10 @@
 
 DAKIRWA is an independent game-development brand created by **Lusdrey**. Its first mainline project is **DAKIRWA CITIES**, a city-building game in early development.
 
+## Canon and creator rights
+
+The [DAKIRWA Foundational Canon](CANON.md) is the controlling public project policy for creator authority, original-work ownership declarations, third-party boundaries, attribution, and canon approval. The public creator credit is **Lusdrey**. Copyright in qualifying original works is distinct from registration of the DAKIRWA trademark; the brand is not represented as registered.
+
 ## About this repository
 
 This is DAKIRWA's public-facing repository. It is intended for material that has been deliberately reviewed and approved for public release, such as:
@@ -34,11 +38,11 @@ Third-party authors, collaborators, tools, technologies, and external materials 
 
 ## Intellectual property and reuse
 
-The repository's [provisional DAKIRWA Proprietary Rights Notice](LICENSE) (DPL-0.1) reserves rights in original materials whose relevant rights are controlled by Lusdrey. No open-source license or general reuse permission is granted. Public visibility does not by itself authorize copying, modification, redistribution, publication, or commercial use, except where applicable law permits or requires otherwise.
+The repository's [DAKIRWA Proprietary Rights Notice](LICENSE) (DPL-0.1), adopted as the current canonical project notice with provisional legal drafting status, reserves rights in original materials whose relevant rights are controlled by Lusdrey. No open-source license or general reuse permission is granted. Public visibility does not by itself authorize copying, modification, redistribution, publication, or commercial use, except where applicable law permits or requires otherwise.
 
 Third-party names, marks, references, software, assets, and materials remain subject to their respective owners' rights and terms. The DAKIRWA notice does not override those terms or claim ownership of third-party material.
 
-See [COPYRIGHT.md](COPYRIGHT.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and [docs/BRAND_AND_NAME_STATUS.md](docs/BRAND_AND_NAME_STATUS.md) for the project's authorship, attribution, and brand-status policies.
+See [CANON.md](CANON.md), [COPYRIGHT.md](COPYRIGHT.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and [docs/BRAND_AND_NAME_STATUS.md](docs/BRAND_AND_NAME_STATUS.md) for the project's authorship, attribution, and brand-status policies.
 
 ## Contributions and contact
 
