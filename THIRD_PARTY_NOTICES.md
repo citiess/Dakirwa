@@ -1,8 +1,10 @@
 # Third-Party Notices and Attribution Register
 
+This register implements the third-party attribution and rights-verification rules in [the DAKIRWA Foundational Canon](CANON.md).
+
 **Project:** DAKIRWA / DAKIRWA CITIES  
 **Version:** 0.1  
-**Status:** Initial register; not a declaration that all project dependencies have been audited.
+**Status:** Canonical register structure; current entries remain incomplete and are not a declaration that all project dependencies have been audited.
 
 This file records third-party material so that it is not mistakenly represented as original work by Lusdrey. An empty register means that no entries have yet been verified and recorded here; it does not mean the project contains no third-party material.
 
