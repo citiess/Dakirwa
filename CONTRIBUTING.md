@@ -1,5 +1,7 @@
 # Contributions
 
+This policy implements the [DAKIRWA Foundational Canon](CANON.md).
+
 DAKIRWA is not currently accepting public code, art, audio, writing, design, or other project contributions.
 
 Please do not submit pull requests, issues, or assets with the expectation that they will be incorporated into DAKIRWA or that rights will transfer to the project. A public discussion or suggestion does not create an employment, commission, assignment, license, partnership, or confidentiality arrangement.
