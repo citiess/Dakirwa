@@ -1,12 +1,14 @@
 # DAKIRWA — Brand and Name Status
 
+This document implements [the DAKIRWA Foundational Canon](../CANON.md).
+
 **Public creator name:** Lusdrey  
 **Brand:** DAKIRWA  
-**Status:** Project name and brand identity in use; trademark registration is not asserted by this document.
+**Status:** Project name and brand identity in use; no trademark registration is asserted or implied.
 
 ## Important distinction
 
-Authorship and copyright in original works are distinct from trademark rights in a name, logo, or other sign. The existence of this repository, the use of the name DAKIRWA, or a copyright notice does not establish that a trademark has been registered.
+Authorship and copyright in qualifying original works are distinct from trademark rights in a name, logo, or other sign. The creator's copyright does not wait for DAKIRWA trademark registration. The existence of this repository, the use of the name DAKIRWA, or a copyright notice does not establish that a trademark has been registered.
 
 Until a relevant trademark registration is confirmed, public materials must not use “registered trademark,” “®,” or language implying registration. Use of “™” should also be reviewed for the intended territory and context.
 
