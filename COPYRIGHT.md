@@ -1,14 +1,16 @@
 # DAKIRWA — Authorship and Copyright
 
+This document implements [the DAKIRWA Foundational Canon](CANON.md) and must be read with it.
+
 **Public creator name:** Lusdrey  
-**Rights-holder identity:** Individual creator using the pseudonym Lusdrey  
+**Rights-holder identity:** Individual creator publicly identified by the pseudonym Lusdrey; civil identity retained in private project records  
 **Project:** DAKIRWA and DAKIRWA CITIES  
 **Policy version:** 0.1  
-**Status:** Provisional; pending legal review
+**Status:** Canonical project authorship policy; legal application and DPL-0.1 wording remain subject to qualified review
 
 ## Authorship statement
 
-DAKIRWA is created by **Lusdrey**, the creative pseudonym of the individual creator. Original materials authored and controlled by Lusdrey are to be credited publicly to Lusdrey. The creator's civil identity is intentionally kept out of this public repository.
+DAKIRWA was created by the individual creator publicly credited as **Lusdrey**. Original materials personally created by the creator and whose relevant rights are controlled by the creator are to be credited publicly to Lusdrey. The creator's civil identity is retained in private project records and is not published in this public repository by default.
 
 The pseudonym identifies the creator; it does not create a company, transfer ownership to the GitHub organization, or establish that every item associated with the project is exclusively owned by the creator.
 
@@ -45,8 +47,8 @@ Maintain an item-level record for material whose provenance or permissions are n
 
 ## Relationship to the proprietary notice
 
-See [LICENSE](LICENSE) for the provisional DAKIRWA Proprietary Rights Notice (DPL-0.1). That notice applies only to material whose relevant rights are controlled by Lusdrey. It does not replace third-party licenses or statutory exceptions.
+See [LICENSE](LICENSE) for the DAKIRWA Proprietary Rights Notice (DPL-0.1), the current canonical public notice with provisional legal drafting status. That notice applies only to material whose relevant rights are controlled by Lusdrey. It does not replace third-party licenses or statutory exceptions.
 
 ## Legal reference
 
-This policy is designed to be consistent with the general framework of Chilean Law No. 17,336, including its provisions on authorship, moral and economic rights, and authorization of uses. It is an operational documentation policy, not a legal opinion. Obtain qualified Chilean legal review before commercial exploitation, licensing, enforcement, or rights transfers.
+Copyright in qualifying original works is separate from trademark registration. This policy is designed to operate within the general framework of Chilean Law No. 17,336, including its provisions on authorship, moral and economic rights, and authorization of uses. It is an operational documentation policy, not a legal opinion. Obtain qualified Chilean legal review before commercial exploitation, licensing, enforcement, or rights transfers.
